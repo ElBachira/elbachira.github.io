@@ -5,6 +5,12 @@ const BOTS_LIST = [
     // --- BOTS MASCULINOS ---
     // =================================================================
     {
+        "nombre": "Acelin",
+        "url": "https://elbachira.github.io/Acelin/",
+        "imagen": "https://files.catbox.moe/1wcj71.jpg", 
+        "genero": "masculino"
+    },
+    {
         "nombre": "Alejandro",
         "url": "https://elbachira.github.io/Alejandro/",
         "imagen": "https://files.catbox.moe/pi6xh1.jpg",
@@ -14,6 +20,12 @@ const BOTS_LIST = [
         "nombre": "Altherian",
         "url": "https://elbachira.github.io/Altherian/",
         "imagen": "https://files.catbox.moe/5jy43s.png", 
+        "genero": "masculino"
+    },
+    {
+        "nombre": "Amias",
+        "url": "https://elbachira.github.io/Amias/",
+        "imagen": "https://files.catbox.moe/02f3u4.jpg", 
         "genero": "masculino"
     },
     {
@@ -28,10 +40,22 @@ const BOTS_LIST = [
         "imagen": "https://files.catbox.moe/q4x0nc.jpg",
         "genero": "masculino"
     },
+        {
+        "nombre": "Do-hwa",
+        "url": "https://elbachira.github.io/Do-hwa/",
+        "imagen": "https://files.catbox.moe/t3y3bf.jpg", 
+        "genero": "masculino"
+    },
     {
         "nombre": "Drexler",
         "url": "https://elbachira.github.io/Drexler/",
         "imagen": "https://files.catbox.moe/yas4xb.png", 
+        "genero": "masculino"
+    },
+    {
+        "nombre": "Eiser",
+        "url": "https://elbachira.github.io/Eiser/",
+        "imagen": "https://files.catbox.moe/mxafas.jpg", 
         "genero": "masculino"
     },
     {
@@ -44,6 +68,12 @@ const BOTS_LIST = [
         "nombre": "Evress",
         "url": "https://elbachira.github.io/Evress/",
         "imagen": "https://files.catbox.moe/5sm4hp.png", 
+        "genero": "masculino"
+    },
+    {
+        "nombre": "Felipe",
+        "url": "https://elbachira.github.io/Felipe/",
+        "imagen": "https://files.catbox.moe/3reyl5.png", 
         "genero": "masculino"
     },
     {
@@ -74,6 +104,12 @@ const BOTS_LIST = [
         "nombre": "Ivaren",
         "url": "https://elbachira.github.io/Ivaren/",
         "imagen": "https://i.postimg.cc/NfzfyVtK/stellan.png", 
+        "genero": "masculino"
+    },
+        {
+        "nombre": "Jack Green",
+        "url": "https://elbachira.github.io/JackGreen/",
+        "imagen": "https://files.catbox.moe/5tji4v.png", 
         "genero": "masculino"
     },
     {
@@ -119,9 +155,21 @@ const BOTS_LIST = [
         "genero": "masculino"
     },
     {
+        "nombre": "Lysandro",
+        "url": "https://elbachira.github.io/Lysandro/",
+        "imagen": "https://files.catbox.moe/n1rdlh.jpg", 
+        "genero": "masculino"
+    },
+    {
         "nombre": "Megamo",
         "url": "https://elbachira.github.io/Megamo-/",
         "imagen": "https://files.catbox.moe/lfq6cx.jpg",
+        "genero": "masculino"
+    },
+    {
+        "nombre": "Niklas",
+        "url": "https://elbachira.github.io/Niklas/",
+        "imagen": "https://files.catbox.moe/bo6f2v.jpg", 
         "genero": "masculino"
     },
     {
@@ -143,6 +191,12 @@ const BOTS_LIST = [
         "genero": "masculino"
     },
     {
+        "nombre": "Pyraen",
+        "url": "https://elbachira.github.io/Pyraen/",
+        "imagen": "https://files.catbox.moe/2k8ne8.jpg", 
+        "genero": "masculino"
+    },
+    {
         "nombre": "Rhykar",
         "url": "https://elbachira.github.io/Rhykar/",
         "imagen": "https://i.postimg.cc/v8J5CXp0/stellan.png", 
@@ -161,21 +215,27 @@ const BOTS_LIST = [
         "genero": "masculino"
     },
     {
-        "nombre": "Vianey",
-        "url": "https://elbachira.github.io/Vianey/",
-        "imagen": "https://files.catbox.moe/v7ne48.jpg", 
-        "genero": "masculino"
-    },
-    {
         "nombre": "Tae-Ha",
-        "url": "https://elbachira.github.io/Tae-Ha/",
+        "url": "https://elbachira.github.io/Vianey/",
         "imagen": "https://files.catbox.moe/96hwnw.png", 
         "genero": "masculino"
     },
     {
-        "nombre": "Archibald",
-        "url": "https://elbachira.github.io/Archibald/",
-        "imagen": "https://files.catbox.moe/your_archibald_image.jpg", 
+        "nombre": "Timaeus",
+        "url": "https://elbachira.github.io/Timaeus/",
+        "imagen": "https://files.catbox.moe/w6kkf2.jpg", 
+        "genero": "masculino"
+    },
+    {
+        "nombre": "Vianey",
+        "url": "https://elbachira.github.io/Tae-Ha/",
+        "imagen": "https://files.catbox.moe/v7ne48.jpg", 
+        "genero": "masculino"
+    },
+    {
+        "nombre": "Winsley",
+        "url": "https://elbachira.github.io/Winsley/",
+        "imagen": "https://files.catbox.moe/3t04d0.jpg", 
         "genero": "masculino"
     },
 
@@ -192,6 +252,18 @@ const BOTS_LIST = [
         "nombre": "Altheris",
         "url": "https://elbachira.github.io/Altheris/",
         "imagen": "https://files.catbox.moe/35vw3y.png", 
+        "genero": "femenino"
+    },
+    {
+        "nombre": "Amia",
+        "url": "https://elbachira.github.io/Amia/",
+        "imagen": "https://files.catbox.moe/o3is1n.jpg", 
+        "genero": "femenino"
+    },
+    {
+        "nombre": "Do-hwa",
+        "url": "https://elbachira.github.io/Dohwa/",
+        "imagen": "https://files.catbox.moe/otvhwu.jpg", 
         "genero": "femenino"
     },
     {
@@ -213,9 +285,21 @@ const BOTS_LIST = [
         "genero": "femenino"
     },
     {
+        "nombre": "Pyran",
+        "url": "https://elbachira.github.io/Pyran/",
+        "imagen": "https://files.catbox.moe/9kgcs6.jpg", 
+        "genero": "femenino"
+    },
+    {
         "nombre": "Valentina",
         "url": "https://elbachira.github.io/Valentina/",
         "imagen": "https://files.catbox.moe/mreenl.jpg", 
         "genero": "femenino"
     }
+    {
+        "nombre": "Wellsy",
+        "url": "https://elbachira.github.io/Wellsy/",
+        "imagen": "https://files.catbox.moe/tdu4ul.png", 
+        "genero": "femenino"
+}
 ];
